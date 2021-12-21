@@ -1,4 +1,4 @@
-# How to release
+## How to release
 
 1. Finalize change log.
 2. Tag `main` with release tag: `git tag -s "vX.Y.Z" -m "Tagging version vX.Y.Z"`
